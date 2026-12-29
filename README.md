@@ -7,14 +7,14 @@ An AI-powered IT Helpdesk Assistant built using **LangGraph, FastAPI, Pinecone, 
 ## Screenshots
 
 ### Home screen
-![Home screen of the IT helpdesk assistant](docs/images/ui-home.png)
+![Home screen of the IT helpdesk assistant](docs/ui-home.png)
 
 ### Answer with agent trace
-![Web search answer with the agent trace panel](docs/images/ui-answer.png)
+![Web search answer with the agent trace panel](docs/ui-answer.png)
 
 ## Architecture
 
-![Agentic RAG architecture diagram](docs/images/architecture.png)
+![Agentic RAG architecture diagram](docs/architecture.png)
 
 ## Features
 
